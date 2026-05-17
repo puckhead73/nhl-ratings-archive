@@ -1,0 +1,9 @@
+ID,Name,City,Abbreviation,League,Conference,Division,Founded,Active
+1,Oilers,Edmonton,EDM,1,1,1,1972,1
+2,Penguins,Pittsburgh,PIT,1,2,2,1967,1
+3,Capitals,Washington,WSH,1,2,2,1974,1
+4,Avalanche,Colorado,COL,1,1,1,1972,1
+5,Maple Leafs,Toronto,TOR,1,2,3,1917,1
+6,Sharks,San Jose,SJS,1,1,4,1991,1
+7,Rangers,New York,NYR,1,2,2,1926,1
+8,Jets,Winnipeg,WPG,1,1,1,1999,1

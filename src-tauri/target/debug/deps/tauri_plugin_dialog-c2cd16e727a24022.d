@@ -1,0 +1,10 @@
+E:\Repositories\nhl_ratings_archive\src-tauri\target\debug\deps\tauri_plugin_dialog-c2cd16e727a24022.d: C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\lib.rs C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\desktop.rs C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\commands.rs C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\error.rs C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\models.rs C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\init-iife.js
+
+E:\Repositories\nhl_ratings_archive\src-tauri\target\debug\deps\libtauri_plugin_dialog-c2cd16e727a24022.rmeta: C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\lib.rs C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\desktop.rs C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\commands.rs C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\error.rs C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\models.rs C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\init-iife.js
+
+C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\lib.rs:
+C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\desktop.rs:
+C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\commands.rs:
+C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\error.rs:
+C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\models.rs:
+C:\Users\puckh\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-plugin-dialog-2.7.0\src\init-iife.js:

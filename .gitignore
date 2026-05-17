@@ -1,0 +1,4 @@
+node_modules
+src-tauri/target/debug/deps/libwindows-96f899958b72a99a.rlib
+src-tauri/target/debug/nhl_ratings_archive.pdb
+src-tauri/target/debug/deps/nhl_ratings_archive.pdb
